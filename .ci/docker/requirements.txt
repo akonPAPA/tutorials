@@ -19,13 +19,13 @@ markdown==3.8.2
 pytorch_sphinx_theme2==0.4.9
 
 # Tutorial dependencies
-tqdm==4.66.1
+tqdm==4.66.3
 numpy==1.24.4
 pydantic>=2.10
 fastapi
 matplotlib
 librosa
-torch==2.12
+torch==2.12.1
 cuda-bindings>=13.1.0  # Required for CUDA graph annotations tutorial
 torchvision
 torchdata
@@ -72,7 +72,7 @@ aiohttp
 scikit-image
 scipy==1.11.1
 numba==0.57.1
-pillow==10.2.0
+pillow==12.2.0
 wget
 gym==0.26.2
 gym-super-mario-bros==7.4.0
